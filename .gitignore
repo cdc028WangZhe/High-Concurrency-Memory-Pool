@@ -1,0 +1,26 @@
+# 编译产物
+benchmark
+*.o
+*.obj
+*.out
+*.exe
+
+# 构建目录
+build/
+bin/
+obj/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 旧版本备份目录
+Concurrent_Memory_Pool_V1/
+
+# 日志与崩溃文件
+*.log
+core
+core.*
+
+# 系统文件
+.DS_Store
